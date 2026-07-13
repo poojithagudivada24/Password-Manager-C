@@ -1,31 +1,30 @@
-# 🔐 Password Manager in C
+# Password Manager in C
 
 A console-based **Password Manager** developed in **C** that helps users securely store and manage their account credentials. The application provides authentication, password management, password generation, encryption, backup, and dashboard features using file handling and modular programming.
 
 ---
 
-# ✨ Features
+#  Features
 
-* 🔑 Login Authentication
-* 🔒 Master Password Protection
-* ➕ Add New Password
-* 👀 View Saved Passwords (Show/Hide)
-* 🔍 Search Password by Website
-* ✏️ Edit Existing Password
-* 🗑️ Delete Password with Confirmation
-* 🎲 Random Password Generator
-* 💪 Password Strength Checker
-* 🔐 Password Encryption & Decryption
-* 📊 Dashboard (Total, Strong, Medium & Weak Password Statistics)
-* 💾 Backup Password Database
-* ⚙️ Settings
+*  Login Authentication
+*  Master Password Protection
+*  Add New Password
+*  View Saved Passwords (Show/Hide)
+*  Search Password by Website
+*  Edit Existing Password
+*  Delete Password with Confirmation
+*  Random Password Generator
+*  Password Strength Checker
+*  Password Encryption & Decryption
+*  Dashboard (Total, Strong, Medium & Weak Password Statistics)
+*  Backup Password Database
+*  Settings
 
   * Change Login Password
   * Change Master Password
 
----
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 * C Programming
 * File Handling
@@ -35,9 +34,8 @@ A console-based **Password Manager** developed in **C** that helps users securel
 * Modular Programming
 * Standard C Libraries
 
----
 
-# 📂 Project Structure
+# Project Structure
 
 ```text
 PasswordManager/
@@ -60,7 +58,7 @@ PasswordManager/
 
 ---
 
-# ▶️ How to Compile
+# How to Compile
 
 Using GCC:
 
@@ -84,7 +82,7 @@ manager.exe
 
 ---
 
-# 📖 Features Explained
+# Features Explained
 
 ### Login Authentication
 
@@ -117,7 +115,7 @@ Creates a backup of the password database in a separate file.
 
 ---
 
-# 📸 Sample Menu
+# Sample Menu
 
 ```text
 1. Add Password
@@ -133,7 +131,7 @@ Creates a backup of the password database in a separate file.
 
 ---
 
-# 🚀 Future Improvements
+# Future Improvements
 
 * Stronger encryption algorithm
 * Password confirmation while adding/editing
@@ -146,7 +144,7 @@ Creates a backup of the password database in a separate file.
 
 ---
 
-# 👩‍💻 Author
+# Author
 
 **Poojitha Gudivada**
 
@@ -161,6 +159,6 @@ Developed as a C programming project to practice:
 
 ---
 
-# 📄 License
+# License
 
 This project is intended for educational and learning purposes.
