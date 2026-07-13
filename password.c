@@ -5,10 +5,10 @@
 #include "password.h"
 #include <time.h>
 #include <conio.h>
-//===========================================
+//==========================================
 //Function:addPassword
 //Purpose:adds passwords to file
-//===========================================
+//==========================================
 void addPassword()
 {
     FILE *fptr;
